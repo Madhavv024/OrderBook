@@ -46,7 +46,7 @@ logging.basicConfig(filename='orderbook.log', level=logging.INFO,
 					format='%(asctime)s - %(levelname)s - %(message)s')
 
 # Dev Lib for testing (remove in production)
-import _dev.dev
+# import _dev.dev
 
 # Event class --------------------------------------------------------
 @dataclass
